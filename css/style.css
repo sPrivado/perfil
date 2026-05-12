@@ -1,0 +1,74 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+    height: 100vh;
+    background-color: rgb(255, 244, 231);
+    font-family:'Times New Roman', Times, serif;
+}
+
+.profile-card{
+
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: blanchedalmond;
+    margin: 10px;
+    
+}
+
+#mifoto{
+    height: 250px;
+    width: 160px;
+}
+
+#btn-alert{
+    height: 50px;
+    width: 120px;
+    padding: 16px 24px;
+    background-color: rgb(212, 15, 15);
+    border-radius: 10px;
+}
+
+#info{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-contador{
+
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: blanchedalmond;
+    
+}
+#botones{
+    background-color: rgb(241, 213, 170);
+    margin: 10px;
+    padding: 20px;
+}
+
+#btnSuma{
+    background-color: rgb(146, 243, 137);
+    width: 120px;
+    height: 100px;
+    font-size: medium;
+}
+#btnResta{
+    background-color: rgb(243, 137, 137);
+    width: 120px;
+    height: 100px;
+    font-size: medium;
+}
+.card-contador #textContador{
+    font-size: large;
+   
+}
